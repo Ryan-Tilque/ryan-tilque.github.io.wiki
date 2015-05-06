@@ -2,6 +2,12 @@
 
 [Falling off the Rock](https://www.youtube.com/watch?v=6rSJ7tYcU3A)
 
+[Legend of Zelda](https://www.youtube.com/watch?v=dXmMQJMFL_I)
+
+[Tree Jumping](https://www.youtube.com/watch?v=-CqrzydvXzg)
+
+[Battlefield 4: Co-op](https://www.youtube.com/watch?v=axBqV0ccuHI)
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/6rSJ7tYcU3A" frameborder="0" allowfullscreen></iframe>
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Zo5-XpQ5Jkk" frameborder="0" allowfullscreen></iframe>
